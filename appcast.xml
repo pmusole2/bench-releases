@@ -1,9 +1,18 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>Bench</title>
     <link>https://github.com/pmusole2/bench-releases</link>
     <description>Bench app updates</description>
     <language>en</language>
+    <item>
+      <title>Bench 0.1.3</title>
+      <pubDate>Tue, 08 Dec 2026 18:55:40 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.3</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.3/Bench-0.1.3.zip" length="35880154" type="application/octet-stream" sparkle:edSignature="vlxqFiAfa5II867w4aMdUFrhPjT03euQH4YV+NhV32anaxPARHW4CWLlnbJ4BpMyOjBYxCYudDGXzIjQX/QbBg==" />
+    </item>
   </channel>
 </rss>
