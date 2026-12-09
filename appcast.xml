@@ -6,6 +6,15 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.9</title>
+      <pubDate>Wed, 09 Dec 2026 18:16:44 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.9</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.9/Bench-0.1.9.zip" length="38190249" type="application/octet-stream" sparkle:edSignature="t7gfVgKQVzmjzpnYfczOOyEfBY9sv5Ivebb2W+QGMRy0/fnkQugDAtj0z83bThPNBProQmhaP1WJ0MU9ogU/AQ==" />
+    </item>
+    <item>
       <title>Bench 0.1.8</title>
       <pubDate>Wed, 09 Dec 2026 14:05:28 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
