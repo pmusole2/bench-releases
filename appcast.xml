@@ -6,13 +6,29 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.35</title>
+      <pubDate>Thu, 24 Dec 2026 12:01:50 GMT</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>0.1.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.35</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.35
+
+- Show the Bench changelog as native text in the update dialog (#1222)
+- Continue numbered and bulleted lists with Shift-Return in Mac chats (#1221)
+- Give Bench a new app icon (#1219)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.35/Bench-0.1.35.zip" length="56700469" type="application/octet-stream" sparkle:edSignature="bHy+vN41XSxCnrg8ClIdCbpaxlJzvyzHDk6dn8bfBp7cuoK7dWMoFNHwMnwKIXNWPLrabUATC95B44JIYMopDg==" />
+    </item>
+    <item>
       <title>Bench 0.1.34</title>
       <pubDate>Thu, 24 Dec 2026 05:44:49 GMT</pubDate>
       <sparkle:version>35</sparkle:version>
       <sparkle:shortVersionString>0.1.34</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.34</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.34</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.34/Bench-0.1.34.zip" length="56201240" type="application/octet-stream" sparkle:edSignature="+js3z/pWHs9AZ+fJ1jAkPoseHNOJI47TUDtUOTXwcNGgN8PwHN9z6TweuRx71bmU0WeUnIZNeeErLa3hJHICBw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.33</title>
@@ -20,8 +36,9 @@
       <sparkle:version>34</sparkle:version>
       <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.33</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.33</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.33/Bench-0.1.33.zip" length="54595162" type="application/octet-stream" sparkle:edSignature="TspEgBsaYG1fcIST8mgiyYIVcVyMJLErFBj1B+dWwvsOJ7DK+3MTTur2nOk+lXnNHcKIO9e/GyFwxgkUUdrsCQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.32</title>
@@ -29,8 +46,9 @@
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.32</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.32</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.32/Bench-0.1.32.zip" length="54434075" type="application/octet-stream" sparkle:edSignature="YhY7qRPX0KEt4BtNWFDC4aid88lgN4K/VGG5u9uKWrNE4+quBK7cYuArKqE58D2iwkCBqj4Ha+xoBqYi3G37DQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.31</title>
@@ -38,8 +56,9 @@
       <sparkle:version>32</sparkle:version>
       <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.31</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.31</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.31/Bench-0.1.31.zip" length="54369193" type="application/octet-stream" sparkle:edSignature="B+esWDpy/5tZe4LQZS/lvVFTsuZQAz81WZms9jvA4zVGV/Z+gm/D5vR6+Jl3L29UejUHlRTvHXXB38j9gguSAQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.30</title>
@@ -47,8 +66,9 @@
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>0.1.30</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.30</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.30</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.30/Bench-0.1.30.zip" length="50471308" type="application/octet-stream" sparkle:edSignature="lKJsqcoGDCaKD8TE3GgKiPB1VPglOAlDk9HbPkY1WxmuYHz7nex+7mWGy/pWdDBsMrdwGEjJK7rjJRCvB1rYBg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.29</title>
@@ -56,8 +76,9 @@
       <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.29</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.29</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.29/Bench-0.1.29.zip" length="50255772" type="application/octet-stream" sparkle:edSignature="V+HG7n1mZDa71+2cwNsaCIs8O38UU8fWILcAbzSVW984iuKnYoWuJywGbG8UetcdaGkMtz/6x9lON9zWDSjzBw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.28</title>
@@ -65,8 +86,9 @@
       <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>0.1.28</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.28</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.28</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.28/Bench-0.1.28.zip" length="50009159" type="application/octet-stream" sparkle:edSignature="QghsTQpSRETi/VLchxj9pWV3VOwADpTPVMMgNGqrmZZyB857rDHkd3xd5SpDOHpIAWpXUj5oRVUAZ4Qi0LIyCw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.27</title>
@@ -74,8 +96,9 @@
       <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.27</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.27</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.27/Bench-0.1.27.zip" length="49867612" type="application/octet-stream" sparkle:edSignature="bJYrmY0TTBoEpIA7FHinKP2XyNhoexOzTVjX2bH66D1Tbtbqt+3OUwSat7iLKeCoyLvtIaUsMqkE88IZ3ZFcAQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.26</title>
@@ -83,8 +106,9 @@
       <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.26</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.26</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.26/Bench-0.1.26.zip" length="49689586" type="application/octet-stream" sparkle:edSignature="W1jmut9P192U/1DPBmbrkPVQbTVWIgG+HP3mJhysmEoYxFgavwVxcgglYksG2jso4U5d1vNA8ghu4wevIJZmBQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.25</title>
@@ -92,8 +116,9 @@
       <sparkle:version>26</sparkle:version>
       <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.25</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.25</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.25/Bench-0.1.25.zip" length="49290937" type="application/octet-stream" sparkle:edSignature="8NUStzgHa+JZebKCU2/i0H2PaBPNDEDKbGqF0+Lxyfp+h8IaD90b3MGflaABNZlXTUJ6b0hohJJ7y7StUG4tCA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.24</title>
@@ -101,8 +126,9 @@
       <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.24</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.24</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.24/Bench-0.1.24.zip" length="48964609" type="application/octet-stream" sparkle:edSignature="h4vpCByLUG0R+MFZKMqn2k9QZv4ld7SuMORk8PLE0trUSADXfPsUJVXelfC4CDNxeNyRVwVsSjQsvN3DjWOoDA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.23</title>
@@ -110,8 +136,9 @@
       <sparkle:version>24</sparkle:version>
       <sparkle:shortVersionString>0.1.23</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.23</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.23</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.23/Bench-0.1.23.zip" length="48776214" type="application/octet-stream" sparkle:edSignature="3ydCQcqInG2VemVIGtO7LflslPD8CmSVBf8yIzuMb6b9ATdS9CXPmqAvyOEdD4amA3Wydkaw0px4OxPWYmoWCA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.22</title>
@@ -119,8 +146,9 @@
       <sparkle:version>23</sparkle:version>
       <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.22</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.22</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.22/Bench-0.1.22.zip" length="48759885" type="application/octet-stream" sparkle:edSignature="9P3lz99xKyjj2vPk3jOMqTm2+h5c5MaVOsjYrBs9uCQo8ZO3hcIb/nfCgice1IPUGvr8l+cYrBtIsl1NWL9iAA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.21</title>
@@ -128,8 +156,9 @@
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.21</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.21</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.21/Bench-0.1.21.zip" length="48450801" type="application/octet-stream" sparkle:edSignature="XkZTD1mMqBBHZDT9n8/nUgDGh/cIjry1OAraKDBLSnHwkZHgnCQPYjtMGsaew/kfKFPkYFIwZ565O/603ZyeCg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.20</title>
@@ -137,8 +166,9 @@
       <sparkle:version>21</sparkle:version>
       <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.20</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.20</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.20/Bench-0.1.20.zip" length="47279387" type="application/octet-stream" sparkle:edSignature="OQq/+MhoM4stEMbFFdELu7stuQNdlTbdVhKdlHdO1BVnfW9xmfYb/P52l3DJ3tM1kyn3J5e7jcV4FYPoo12wCw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.19</title>
@@ -146,8 +176,9 @@
       <sparkle:version>20</sparkle:version>
       <sparkle:shortVersionString>0.1.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.19</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.19</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.19/Bench-0.1.19.zip" length="45914406" type="application/octet-stream" sparkle:edSignature="YKW0NngyJb0ef7dDLQAL1zykKJYP2joE+7qTNL6HReEqY87dppEEIiO0f3fxmpfxPWS77vTXZipzzBNHbNRCAA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.18</title>
@@ -155,8 +186,9 @@
       <sparkle:version>19</sparkle:version>
       <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.18</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.18</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.18/Bench-0.1.18.zip" length="45688376" type="application/octet-stream" sparkle:edSignature="H8b1bFfxogbZq0vdGaazA39CjnUJ0dSCovCbiV2zC4xodmxqlbJWfnDCs6H2HcXPPCIYgF4yO8SPR8PVfRcBCg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.17</title>
@@ -164,8 +196,9 @@
       <sparkle:version>18</sparkle:version>
       <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.17</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.17</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.17/Bench-0.1.17.zip" length="45654308" type="application/octet-stream" sparkle:edSignature="XhrhmQJMMnNZBEdMMo+wrxlVTE0VkbqTVIhry6qlmS0gcQGehgT4vsroxhdsYI2Y1jv6pDAhnMw7kEDlcA26CQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.16</title>
@@ -173,8 +206,9 @@
       <sparkle:version>17</sparkle:version>
       <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.16</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.16</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.16/Bench-0.1.16.zip" length="45451596" type="application/octet-stream" sparkle:edSignature="s3HWR4RWyQS0ztsI6YGig8WGzu88J4BThNZOdAuXF70CzvnsdydZpKWRoJNVTtgnmdsGrCscrapoE2xg4iWjAA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.15</title>
@@ -182,8 +216,9 @@
       <sparkle:version>16</sparkle:version>
       <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.15</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.15</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.15/Bench-0.1.15.zip" length="44174609" type="application/octet-stream" sparkle:edSignature="rIVmsTmTVpb5ISr3E9ll7yePUQ8m9IeRyAsUkG/9mvhiLvoBDBhYMhTiteIIDrdYP82lDduKJYryH6rM+KiLBA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.14</title>
@@ -191,8 +226,9 @@
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.14</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.14</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.14/Bench-0.1.14.zip" length="43878757" type="application/octet-stream" sparkle:edSignature="g/vtuhuytnMWDdUSjQ147YUo6z4rxDeRVaTtCalcsCcXSztATbT++ajEOZFSKTJIxW83zjIUaKZCfnp+YEJQDw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.13</title>
@@ -200,8 +236,9 @@
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.13</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.13</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.13/Bench-0.1.13.zip" length="41278425" type="application/octet-stream" sparkle:edSignature="Yp953LWY4p6lktHW/R5GaUz3+kE2NlkxATKwx2UwLK9+cX9FBwNcOK667KDmDzeHHOhTpLAVCwM34dj6AAlWAQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.12</title>
@@ -209,8 +246,9 @@
       <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.12</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.12</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.12/Bench-0.1.12.zip" length="41345109" type="application/octet-stream" sparkle:edSignature="jBGbytUMDDdLRBgzMvn3fRt6z45KWl9Vx+y/dvqSBBAwaMVcrSxML+c3MZGGYFcmGeEbMyOmGxP+bh5QXbeHCA==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.11</title>
@@ -218,8 +256,9 @@
       <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.11</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.11</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.11/Bench-0.1.11.zip" length="40684924" type="application/octet-stream" sparkle:edSignature="o2ICPYlXrKO87l5R1tmg9f1qNQ7TpzejP3s2ZrV0Js/tdOe5pMA7b497EOlGnJtvY4sY/eIRmoCptFTBs8n3CQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.10</title>
@@ -227,8 +266,9 @@
       <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>0.1.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.10</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.10</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.10/Bench-0.1.10.zip" length="40261632" type="application/octet-stream" sparkle:edSignature="iA4MNKz+bWpySEVeLAwZqXrZ+S60Go/LYzB6bUo7PXLNHcBsNF/G/Y/a/06e90LgfhA7LY12Q9uuq5GIh25FCg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.9</title>
@@ -236,8 +276,9 @@
       <sparkle:version>10</sparkle:version>
       <sparkle:shortVersionString>0.1.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.9</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.9</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.9/Bench-0.1.9.zip" length="38190249" type="application/octet-stream" sparkle:edSignature="t7gfVgKQVzmjzpnYfczOOyEfBY9sv5Ivebb2W+QGMRy0/fnkQugDAtj0z83bThPNBProQmhaP1WJ0MU9ogU/AQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.8</title>
@@ -245,8 +286,9 @@
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>0.1.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.8</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.8</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.8/Bench-0.1.8.zip" length="37401015" type="application/octet-stream" sparkle:edSignature="mAaSsRSSUgrjDt6K7L1cEWyeezkV+UCunRMgCcaCoDMFO+BxcQ/rUNmQZkYwdM0pOHzTw8ktjCoRONu5QmdyBg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.7</title>
@@ -254,8 +296,9 @@
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.7</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.7</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.7/Bench-0.1.7.zip" length="36640183" type="application/octet-stream" sparkle:edSignature="LiXL0QZtwHbnxQFMqX2PYwZISOlpgSYknr0TcQv1ljEeI9AvE4ZTuEZABsLJ/zEXGQXFcZ2RvFQ5rIgQABr9Bg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.6</title>
@@ -263,8 +306,9 @@
       <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.6</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.6</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.6/Bench-0.1.6.zip" length="36431817" type="application/octet-stream" sparkle:edSignature="hA/AsKaZ18v/uw6bNZ+11y5bQ/T+kVB6ApMuIN0qZ0ATlYOS2bqttXIkRQD7BzXqPvNcfxkoJJMLRqedZ/68Dg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.5</title>
@@ -272,8 +316,9 @@
       <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.5</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.5</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.5/Bench-0.1.5.zip" length="36363599" type="application/octet-stream" sparkle:edSignature="BtHsXD5HZHl/mWtXNheV4AtFLBFnKzdAt1lInwOLkTdbRseRoBkFLIXc9r4ulzszJv4mWh5u42FNEOsxfg/nCQ==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.4</title>
@@ -281,8 +326,9 @@
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.4</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.4</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.4/Bench-0.1.4.zip" length="35978604" type="application/octet-stream" sparkle:edSignature="TeJED2JjPLIUdZqfalBzjcS8SihWXxz+Fbzbh1Vip3vVXHaA1QXF5H6Fc6BYLbhOXpu0sPcxZYayo5zMporUBw==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
     <item>
       <title>Bench 0.1.3</title>
@@ -290,8 +336,9 @@
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.3</sparkle:releaseNotesLink>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.3</sparkle:fullReleaseNotesLink>
       <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.3/Bench-0.1.3.zip" length="35880154" type="application/octet-stream" sparkle:edSignature="vlxqFiAfa5II867w4aMdUFrhPjT03euQH4YV+NhV32anaxPARHW4CWLlnbJ4BpMyOjBYxCYudDGXzIjQX/QbBg==" />
+      <description sparkle:format="plain-text">Release notes are unavailable in Bench for this older version.</description>
     </item>
   </channel>
 </rss>
