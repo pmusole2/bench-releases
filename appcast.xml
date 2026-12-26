@@ -6,6 +6,33 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.37</title>
+      <pubDate>Sat, 26 Dec 2026 07:27:20 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.37</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.37
+
+- Await canvas evaluation before constructing the result tuple (#1294)
+- P1-5 — Web and X research with claim checks (#1284)
+- P2-11 — Everyday starter skills (#1286)
+- P2-1 Add Apple Reminders and Calendar tools to the Mac Host (#1287)
+- Shorten fixed test waits and record the bench-host compile spike (#1283)
+- Fix remote bootstrap log race and Desktop recording assertion (#1282)
+- P3-5 — Everyday result cards on mobile (#1281)
+- Remove unused helpers, duplicate identity copies, and a tautological TLS assertion (#1279)
+- Harden the Fly.io Machines deploy kit for the LaunchDock Cloud Host (#1280)
+- Auto-configure the webhook relay from environment on first --serve boot (#1275)
+- P3-5 — Everyday result cards in LaunchDock Desktop (#1277)
+- Finish visual bot chat: attachment guidance, accessible lightbox, matching map colours (P0-12) (#1276)
+- Auto-configure the blind relay from environment on first --serve boot (#1273)
+- Add a Cloudflare Workers relay deployment kit for LaunchDock (#1274)
+- Close delivery-rule follow-ups for authorization, tool gating, and workers (#1272)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.37/Bench-0.1.37.zip" length="59064023" type="application/octet-stream" sparkle:edSignature="/8sX1ZwaeCoHbs6y1b2PIWxZEhZgi6qVByXQzjcBs/vHV4p351/JzgZkUlwpv0IHaPX9OwVreVbpvb64t2jBDg==" />
+    </item>
+    <item>
       <title>Bench 0.1.36</title>
       <pubDate>Fri, 25 Dec 2026 12:15:32 GMT</pubDate>
       <sparkle:version>37</sparkle:version>
