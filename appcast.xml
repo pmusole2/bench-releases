@@ -6,6 +6,20 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.39</title>
+      <pubDate>Sun, 27 Dec 2026 10:13:37 GMT</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.39</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.39
+
+- Add Liquid Glass chrome to Desktop with an Appearance toggle (#1322)
+- Match Desktop Automation header height to PulseHero (#1321)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.39/Bench-0.1.39.zip" length="59956311" type="application/octet-stream" sparkle:edSignature="x5u9TpL5OvVKRs+TljB6/ZH4VAMov4tTj+0pdoLmjJUKpMSzXJ0LjV0hACvKYHg82S0fl3AliqLNw+E+RabODw==" />
+    </item>
+    <item>
       <title>Bench 0.1.38</title>
       <pubDate>Sun, 27 Dec 2026 06:54:38 GMT</pubDate>
       <sparkle:version>39</sparkle:version>
