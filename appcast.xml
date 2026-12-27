@@ -6,6 +6,33 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.38</title>
+      <pubDate>Sun, 27 Dec 2026 06:54:38 GMT</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.38</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.38
+
+- Show hidden-worker activity in Desktop chats (#1320)
+- Show live hidden-worker activity on Mobile threads (#1319)
+- Use the full Desktop Settings pane and restore Automation Pulse colours (#1318)
+- Add explicit run visibility and live thread background activity (#1317)
+- Keep every bot responsive with invisible background workers (#1301)
+- Save health, meal, and home plans into Notes and Reminders (#1315)
+- Let chat replies inspect image and PDF attachments (#1314)
+- Add a morning-briefing routine preset (#1316)
+- Make the Desktop Gmail card subtitle follow the connection state (#1313)
+- Add spoken playback for settled bot replies on Desktop (#1312)
+- Add optional spoken playback for settled mobile bot replies (#1311)
+- Separate bot beats into their own messages and give Desktop chats real bubbles (#1309)
+- Sync read, notice, and mid-reply handoff state across owner devices (#1278)
+- Keep Send visible and remove Stop and the waiting note from Desktop assistant chat (#1306)
+- Show only bots and channels in the Desktop Chats sidebar (#1308)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.38/Bench-0.1.38.zip" length="59885661" type="application/octet-stream" sparkle:edSignature="U7l2JAnwtZEKhOPd0/FAR2mJXxe8zpZrWrRBD4z9Zx32VyEOpj9WpamxhM9P98/UKJQ5BOhCzhgZCJLg37rPDw==" />
+    </item>
+    <item>
       <title>Bench 0.1.37</title>
       <pubDate>Sat, 26 Dec 2026 07:27:20 GMT</pubDate>
       <sparkle:version>38</sparkle:version>
