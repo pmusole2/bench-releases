@@ -6,6 +6,32 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.40</title>
+      <pubDate>Mon, 28 Dec 2026 02:47:01 GMT</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.40</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.40
+
+- Add Wave 2 native bot tools for UI parity (#1336)
+- Hold bot chat replies until each beat is whole (#1333)
+- Unlock Wave 1 bot autonomy for reads, search, and own skills (#1335)
+- Give worker bots full board autonomy for general tasks (#1334)
+- Fix empty reports from Antigravity subagents after a permission denial (#1329)
+- Show general board tasks and compact bot activity on Desktop (#1332)
+- Deliver long direct replies in parts and explain direct-reply failures (#1328)
+- List standalone boards and general task details on Mobile (#1331)
+- Fix board drag-and-drop and open a task dialog on click (#1330)
+- Keep desktop chat beats in order and fit hover controls and Markdown tables (#1327)
+- Keep root bot follow-up beats separate in Host chat (#1325)
+- Show the live activity row below the reply bubble on Desktop (#1326)
+- Keep the dark glass composer evenly tinted with one focus outline (#1324)
+- Set the EAS project and store IDs for LaunchDock Mobile (#1323)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.40/Bench-0.1.40.zip" length="60200068" type="application/octet-stream" sparkle:edSignature="7aJSKHpyMeMiHFIN5SHfIyHONg18tDXcB0zMnWBxZkRZNNL9Tb4nOz97L3ao6PjBqeayoiDMSlSM9nXMKM8gBQ==" />
+    </item>
+    <item>
       <title>Bench 0.1.39</title>
       <pubDate>Sun, 27 Dec 2026 10:13:37 GMT</pubDate>
       <sparkle:version>40</sparkle:version>
