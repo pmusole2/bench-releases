@@ -6,6 +6,24 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.41</title>
+      <pubDate>Mon, 28 Dec 2026 10:14:59 GMT</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.41</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.41
+
+- Fix Host subagent continuation, PR watches, wakeups, redaction, and sed I (#1341)
+- Show what each permission mode allows and draw Markdown images in Desktop chat (#1342)
+- Unify Bench Host permissions and evaluate shell commands per segment (#1337)
+- Make Host bots default coding work to start_coding_thread (#1339)
+- Distinguish coding thread activity and keep bold links out of chat sources (#1340)
+- Fix desktop chat order, sidebar recency and bubble text selection (#1338)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.41/Bench-0.1.41.zip" length="60720352" type="application/octet-stream" sparkle:edSignature="WH+qkokvQ04MxkoNcGdvGdSGa5LGCoq1kXy3HoarcsCMFJoP2Bh9OYFDGhvtlpFKiIQ4MNDe9QBxpmPLWhkEBA==" />
+    </item>
+    <item>
       <title>Bench 0.1.40</title>
       <pubDate>Mon, 28 Dec 2026 02:47:01 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
