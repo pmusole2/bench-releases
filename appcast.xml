@@ -6,6 +6,31 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.42</title>
+      <pubDate>Tue, 29 Dec 2026 02:07:18 GMT</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.42</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.42
+
+- Polish Desktop bot activity, selection and panel motion (#1352)
+- Redesign the Team World with saved bot avatars and a vivid studio (#1354)
+- Desktop: Create channels and manage bot members from Chats (#1355)
+- Add New Channel and channel member controls on mobile (#1351)
+- Run slow Host commands off the loop and add channel create and member RPCs (#1353)
+- Enable WAL and pool read-only SQLite connections for Host journal queries (#1350)
+- Add a Full Smoked Glass surface option with adjustable smoke (#1349)
+- Move Board cards at once and keep Boards and Routines live (#1348)
+- Stop path secret false positives and make Full Access skip approval cards (#1347)
+- Advance Desktop approval cards immediately while decisions are sending (#1345)
+- Show chat images at reading size with names and a stepping viewer (#1346)
+- Fix mobile live refresh, send order, settings errors, and attachment retry (#1344)
+- Remove internal reference docs and replace the bundled Antigravity icon (#1343)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.42/Bench-0.1.42.zip" length="61484554" type="application/octet-stream" sparkle:edSignature="PpsshWfvB6jYtIROzGw3hf1ZsoufcmS34NmzXzw1YdglOjCmgDxc3IL2iJ6bNGLw7YLPBUusXM50bNZYbcPFCA==" />
+    </item>
+    <item>
       <title>Bench 0.1.41</title>
       <pubDate>Mon, 28 Dec 2026 10:14:59 GMT</pubDate>
       <sparkle:version>42</sparkle:version>
