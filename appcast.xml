@@ -6,6 +6,33 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.43</title>
+      <pubDate>Tue, 29 Dec 2026 20:41:36 GMT</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.1.43</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.43</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.43
+
+- Drop repeated driver wake lecture and duplicate DM rules (#1369)
+- Use clean feat/fix team branch names stored on coding tasks (#1370)
+- Warm macOS coding worktrees with an APFS clone of node_modules (#1368)
+- Auto-start Host PR watch when a coding PR opens or attaches (#1366)
+- Combine push and open PR into publish_coding_pr (#1367)
+- Keep the originating owner ask on coding-thread wakes (#1363)
+- Refuse open_coding_pr until the branch is pushed (#1361)
+- Preserve Host internal Device authors and keep driver wakes concise (#1365)
+- Let Desktop read live progress on forked Driving wake chats (#1364)
+- Remove merged worktrees that only contain gitignored build artifacts (#1362)
+- Desktop: Open threads, Teams and pages without the wait (#1358)
+- Allow Host thread branches in auto push and draft PR policy (#1359)
+- Run Host recall lexical FTS once with EXISTS eligibility (#1360)
+- Log provider exit details when a turn is cut off (#1356)
+- Simplify Desktop thread headers and keep visible activity moving (#1357)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.43/Bench-0.1.43.zip" length="61487090" type="application/octet-stream" sparkle:edSignature="xCOvXed6ex2MLCpX5JWgmpKLReI0Fd8RcoWqF3y3B2DQYD3xdxHy4lkEF5tJ9x6D9003Cpv2fEblLMePYfNjBg==" />
+    </item>
+    <item>
       <title>Bench 0.1.42</title>
       <pubDate>Tue, 29 Dec 2026 02:07:18 GMT</pubDate>
       <sparkle:version>43</sparkle:version>
