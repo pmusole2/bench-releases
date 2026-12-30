@@ -6,6 +6,33 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.44</title>
+      <pubDate>Wed, 30 Dec 2026 04:41:31 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.1.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.44</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.44
+
+- Answer Auto and Full publish and review calls inline (#1385)
+- COS-316 List MCP connectors by provider for owner-driven coding threads (#1384)
+- COS-319 Wake direct coding threads once per failed CI head (#1383)
+- COS-318 Allow owner coding threads to request reviews and merge inline (#1382)
+- COS-317 Scope owner coding controls to threads launched by the caller (#1381)
+- COS-315 Inherit owner MCP servers for trusted coding delegates (#1379)
+- COS-312 Allow owner-driven coding threads to start siblings (#1378)
+- Keep Driving wake rooms out of the sidebar (#1380)
+- Allow Auto and Full coding threads to publish their own task branch (#1375)
+- Adopt advanced Desktop list pins and retry final chat reads through Host pin expiry (#1377)
+- Checkpoint streaming Run tools and remove the PR-watch event scan (#1374)
+- Advance ListViews pages to the live cut and widen pin lifetime and caps (#1376)
+- Coalesce Desktop Host reconnects behind one non-blocking backoff (#1373)
+- Keep Host recall rebuilds on the reader and skip rescans for unchanged scope (#1372)
+- Separate chat and coding warm CLI limits and keep idle sessions for 30 minutes (#1371)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.44/Bench-0.1.44.zip" length="61617911" type="application/octet-stream" sparkle:edSignature="muMPayt8LYFWhvTRCHJp83n0l2DQBRum6CLCG5SoGXINtvb9BLR5du0uaqPHDS3qKl5DBkTf/GA4B6MFOiVXDw==" />
+    </item>
+    <item>
       <title>Bench 0.1.43</title>
       <pubDate>Tue, 29 Dec 2026 20:41:36 GMT</pubDate>
       <sparkle:version>44</sparkle:version>
