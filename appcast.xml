@@ -6,6 +6,33 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.45</title>
+      <pubDate>Wed, 30 Dec 2026 14:01:55 GMT</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.1.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.45</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.45
+
+- Resolve paired-device messages to the owner instead of Author unavailable (#1400)
+- Mobile: classify Linux Hosts as Cloud and show chats from every paired Host (#1399)
+- Log slow serving-loop steps, Host startup phases and ReadBlob phases (#1387)
+- Accept large Claude image results and name an oversized frame (#1394)
+- Process pending capacity redirects while sibling children run (#1397)
+- Allow a one-time owner override when GitHub Actions never started (#1390)
+- Mobile: chat no longer blank with a very tall reply (#1398)
+- Mobile: Chats lists bots and channels, not every thread (#1395)
+- Match qualified Codex app tools and refresh served-tool and worktree fixtures (#1396)
+- Log why the Host refused a command (#1391)
+- Update mobile release notes for LaunchDock: AI Bots (#1393)
+- Reach every worktree, bound optional fetches, read root lockfiles once (#1389)
+- Prepare LaunchDock Mobile for store releases (#1392)
+- Stop repeated missing chat run reads, refresh repository status and flag aborted merges (#1386)
+- Cap Desktop Host startup retries at 250 ms (#1388)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.45/Bench-0.1.45.zip" length="61760871" type="application/octet-stream" sparkle:edSignature="sTxMgKfqivdhvWRRRL+z22dN3sNul+hTsNY9yfW+fbhiIaHDtwIxYyyrwCYjhqAgQUvzDRlxGftIAUjLKTv9Bw==" />
+    </item>
+    <item>
       <title>Bench 0.1.44</title>
       <pubDate>Wed, 30 Dec 2026 04:41:31 GMT</pubDate>
       <sparkle:version>45</sparkle:version>
