@@ -6,6 +6,58 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.46</title>
+      <pubDate>Fri, 01 Jan 2027 00:27:09 GMT</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>0.1.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.46</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.46
+
+- Skip wasted work when switching pages and opening Settings (#1463)
+- Fix six Native layout bugs in Runs, Memory, Team, Usage and chat shortcuts (#1461)
+- Update seven Desktop tests that fail on main (#1462)
+- Add the Dock layout (#1460)
+- Manage bot app access from Tools on phone and desktop (#1416)
+- Add Floating panes glass to the Native layout (#1456)
+- Drag a card to another column on the iPad's board (#1459)
+- Search every Host from the iPad's sidebar (#1458)
+- Match the iPad's Chats and Appearance to the approved design (#1457)
+- Open and answer requests in place on the iPad's Needs you (#1455)
+- Give the iPad's Team, projects, boards and routines the whole page (#1454)
+- Add the iPad details panel (#1453)
+- Bring the Mac sidebar to iPad (#1452)
+- Open one page at a time on iPad, under one toolbar (#1451)
+- Show Hosts, Pair and Settings in two panes on wide Android (#1450)
+- Show Needs you and Manage in two panes on wide Android (#1449)
+- Give wide Android screens a rail and a chat beside the list (#1448)
+- Add the Native layout and Liquid Glass styles to Desktop (#1440)
+- Draw pairing as designed (#1447)
+- Draw Hosts and the Host page as designed (#1446)
+- Give a task its own page as designed (#1445)
+- Draw Projects and boards on the phone as designed (#1444)
+- Mobile: Routines in the new design (#1443)
+- Mobile: Manage, Bots and the bot page in the new design (#1442)
+- Mobile: read a chat's last line again once its reply is finished (#1441)
+- Mobile: Needs you as a list, with each request on its own screen (#1439)
+- Mobile: requests in a chat to the approved design, with one-tap answers (#1438)
+- Mobile: result cards, artifacts and the command list to the approved design (#1437)
+- Mobile: bot exchanges, bot-to-bot chats and the offline note to the approved design (#1436)
+- Show steps, code changes and the current step in mobile chats (#1435)
+- Rebuild the mobile chat header, messages and composer to the approved design (#1434)
+- Rebuild the New sheets to the approved design (#1433)
+- Add owner-scoped Host tool discovery, safe imports and bot grants (#1415)
+- Rebuild the Chats page to the approved design (#1432)
+- Give phone pages the approved headers, tab bar and Settings (#1431)
+- Add density, text size and corners to mobile Appearance (#1430)
+- Give the shared mobile controls the approved design's sizes and surfaces (#1429)
+- Show what each mobile bot is doing with rings and badges (#1428)
+- Give mobile bots the five approved characters (#1427)
+- Use the approved design's icons in the phone app (#1426)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.46/Bench-0.1.46.zip" length="66909750" type="application/octet-stream" sparkle:edSignature="Ih9lwR97McwpvuOu8j/TVNlaC1miojMj3+nAAVMUlTP/TlisZUzApPBM64H0vSjqYrTaReicMsaPPY5kLpMjCg==" />
+    </item>
+    <item>
       <title>Bench 0.1.45</title>
       <pubDate>Wed, 30 Dec 2026 14:01:55 GMT</pubDate>
       <sparkle:version>46</sparkle:version>
