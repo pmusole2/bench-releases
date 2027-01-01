@@ -6,6 +6,30 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.48</title>
+      <pubDate>Fri, 01 Jan 2027 16:24:49 GMT</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.48</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.48
+
+- Deliver reviews before simultaneous turn settlements (#1480)
+- Let the driver retry an unclear review once on the same commit (#1479)
+- Let post-merge cleanup remove worktrees that contain an ignored .expo folder (#1478)
+- Invite a phone by link and limit what each phone reaches (#1471)
+- Carry the owner's batch merge approval into later driver turns (#1474)
+- Run Calendar, Reminders and Notes edits immediately in Full access (#1477)
+- Fix the phone app's five lint problems (#1476)
+- Include multiline coding reports in driver wakes (#1473)
+- Show bot-to-bot exchanges on the phone as they are read, and read a thread's messages directly (#1472)
+- Clarify Full access on desktop and mobile and restore Auto approval coverage (#1475)
+- Show what the bot is doing in chat while it drives a coding thread (#1469)
+- Honor Full access for coding commands and read tools (#1470)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.48/Bench-0.1.48.zip" length="67101485" type="application/octet-stream" sparkle:edSignature="DAx3ShNjC4si91uh9U7x6ks02XdPTSGjZoottwpRCnO1wazonlez2BSSjHjtQ8N+9F29/mc+GMFUx26ChLHhCA==" />
+    </item>
+    <item>
       <title>Bench 0.1.47</title>
       <pubDate>Fri, 01 Jan 2027 02:47:42 GMT</pubDate>
       <sparkle:version>48</sparkle:version>
