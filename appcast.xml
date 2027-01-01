@@ -6,6 +6,23 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.47</title>
+      <pubDate>Fri, 01 Jan 2027 02:47:42 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.1.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.47</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.47
+
+- Make Native glass as see-through as the wireframes (#1468)
+- Keep bot progress notes in spoken order before the answer (#1466)
+- Stop routine Host checks from holding up clicks (#1467)
+- Show only the appearance settings that apply to the chosen layout and theme (#1464)
+- Fix mobile chat playback, Host context, headers and step status (#1465)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.47/Bench-0.1.47.zip" length="66967467" type="application/octet-stream" sparkle:edSignature="kqoJYnQnEj0ihpFLwW/l5Mdt5K8AC4LtBVMxX00Zzj2s+HHT9dyumC9oWYsBfs1mAYb48ed7kYKdUuTqVbe4AA==" />
+    </item>
+    <item>
       <title>Bench 0.1.46</title>
       <pubDate>Fri, 01 Jan 2027 00:27:09 GMT</pubDate>
       <sparkle:version>47</sparkle:version>
