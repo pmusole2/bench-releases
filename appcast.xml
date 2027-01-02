@@ -6,6 +6,48 @@
     <description>Bench app updates</description>
     <language>en</language>
     <item>
+      <title>Bench 0.1.49</title>
+      <pubDate>Sat, 02 Jan 2027 18:01:23 GMT</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>0.1.49</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <sparkle:fullReleaseNotesLink>https://github.com/pmusole2/bench-releases/releases/tag/v0.1.49</sparkle:fullReleaseNotesLink>
+      <description sparkle:format="markdown">Bench 0.1.49
+
+- Reuse approval and activity lookups while rendering All projects (#1505)
+- Wait for Changes before fetching a lone unselected patch (#1504)
+- Recover a visible channel after two expired opening reads (#1503)
+- Show full command time alongside the measured build slot wait (#1500)
+- Restore archived coding threads without showing stale work (#1482)
+- Compute chat activity once per timeline update (#1481)
+- Resolve bot activity once for each World or Everyone update (#1509)
+- Avoid recounting unchanged waiting items on every sidebar read (#1502)
+- Skip link matching on Desktop text without a Bench URL (#1507)
+- Retry missing chat run details without repeating failed batches (#1490)
+- Separate Desktop queue waits and run-list page failures (#1506)
+- Wait for Needs You reads before testing Projects navigation (#1483)
+- Reduce SQLite writes when refreshing long threads (#1510)
+- Skip unrelated outbox files when checking stopped driver replies (#1508)
+- Break down slow Host wake passes without adding scans (#1497)
+- Offer coding history only where the bot can read it (#1495)
+- Keep late check failures visible on bounded task reports (#1499)
+- Measure remote checks and slow merge phases separately (#1498)
+- Move queued merge checks off the Host request loop (#1496)
+- Keep PR status queries off the Host request loop (#1491)
+- Guide the driver through a blocked checkout without repeated Git attempts (#1494)
+- Report a managed checkout that left its branch at turn completion (#1493)
+- Explain when publishing can retry after a missing checkout HEAD (#1492)
+- Keep coding workers on the branch assigned to their managed worktree (#1489)
+- Fix the 23 failing bench-host tests on main (#1501)
+- Run merge follow-ups after a verified merge without another reply (#1488)
+- Let the driving bot decide when to close a merged coding task (#1484)
+- Call the product LaunchDock in everything bots read (#1487)
+- Replace the long mobile model lists with a provider picker (#1485)
+- Simplify the bot publish policy by removing redundant rules (#1486)
+</description>
+      <enclosure url="https://github.com/pmusole2/bench-releases/releases/download/v0.1.49/Bench-0.1.49.zip" length="67101152" type="application/octet-stream" sparkle:edSignature="y9a9OKtIAcCj/mgOhLzQzqzD/6Md8QHc8lYCU1/O6IYDndE9+x5fAsQH5vZme9m82j5QdaA1LE3MRf+vDSz7BA==" />
+    </item>
+    <item>
       <title>Bench 0.1.48</title>
       <pubDate>Fri, 01 Jan 2027 16:24:49 GMT</pubDate>
       <sparkle:version>49</sparkle:version>
